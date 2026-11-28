@@ -1,0 +1,4 @@
+[GLUA_STK] ip=127.0.0.1 track=fortmagma
+1. nome=2109swag kart=pidgin pos=1
+2. nome=joao kart=beastie pos=2
+

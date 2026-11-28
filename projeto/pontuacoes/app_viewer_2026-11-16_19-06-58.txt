@@ -1,0 +1,8 @@
+[GLUA _STK] ip=127.0.0.1 track=ravenbridge_mansion
+1. nome=vasco f kart=pidgin pos=1
+2. nome=Varina Pipa kart=pidgin pos=2
+3. nome=2109swag kart=sara_the_racer pos=3
+4. nome=kitto kart=pidgin pos=4
+5. nome=skyfirewater kart=pidgin pos=5
+6. nome=rapha_august kart=pidgin pos=6
+

@@ -1,0 +1,5 @@
+[GLUA _STK] ip=127.0.0.1 track=black_forest
+1. nome=vasco f kart=pidgin pos=1
+2. nome=2109swag kart=pidgin pos=2
+3. nome=Varina Pipa kart=pidgin pos=3
+
